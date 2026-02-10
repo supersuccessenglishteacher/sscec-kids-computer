@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>কম্পিউটারের প্রজন্ম - SSCEC</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #f8faff;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(135deg, #0f4c75, #3282b8);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .container {
+            max-width: 850px;
+            margin: -40px auto 50px;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+        h1 { margin: 0; font-size: 2.2rem; }
+        .intro { font-size: 1.1rem; color: #555; text-align: center; margin-bottom: 30px; font-style: italic; }
+        
+        .generation-card {
+            background: #fdfdfd;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .generation-card h2 {
+            color: #0f4c75;
+            font-size: 1.8rem;
+            margin-top: 0;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            justify-content: center;
+        }
+        .generation-card h2 .badge {
+            background: #3282b8;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        .image-box {
+            margin: 20px 0;
+            border: 3px solid #e0e0e0;
+            border-radius: 10px;
+            overflow: hidden;
+            width: 100%;
+            max-width: 400px;
+        }
+        .image-box img {
+            max-width: 100%;
+            height: auto; /* উচ্চতা স্বয়ংক্রিয়ভাবে ঠিক হবে */
+            display: block;
+            object-fit: contain; /* ছবিটি না কেটে সম্পূর্ণ ফ্রেমের ভেতরে থাকবে */
+            margin: 0 auto;
+        }
+        .features-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+            text-align: left;
+            width: 100%;
+            max-width: 600px;
+        }
+        .features-list li {
+            background: #eef7ff;
+            margin-bottom: 8px;
+            padding: 10px 15px;
+            border-left: 4px solid #3282b8;
+            border-radius: 5px;
+            font-size: 0.95rem;
+        }
+        .features-list li i {
+            color: #3282b8;
+            margin-right: 8px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background: #0f4c75;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+        .back-btn:hover { background: #3282b8; transform: translateY(-3px); }
+        
+        footer {
+            text-align: center;
+            padding: 25px;
+            font-size: 0.9rem;
+            color: #777;
+            margin-top: 40px;
+            background-color: #eaf1f8;
+            border-top: 1px solid #dee2e6;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px; margin-top: -30px; }
+            h1 { font-size: 1.8rem; }
+            .generation-card { padding: 15px; }
+            .generation-card h2 { font-size: 1.5rem; }
+            .image-box img { height: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>কম্পিউটারের প্রজন্ম (Generations of Computer)</h1>
+    <p>প্রযুক্তির বিবর্তনে কম্পিউটারের যুগান্তকারী পরিবর্তন</p>
+</header>
+
+<div class="container">
+    <p class="intro">আমরা কম্পিউটারের যুগান্তকারী পরিবর্তনগুলোকে বিভিন্ন প্রজন্মে ভাগ করে থাকি। প্রতিটি প্রজন্মই আগের চেয়ে কম্পিউটারকে আরও দ্রুত, ছোট, সস্তা এবং শক্তিশালী করেছে।</p>
+
+    <div class="generation-card">
+        <h2><span class="badge">১ম প্রজন্ম</span> ভ্যাকুয়াম টিউব যুগ (১৯৪০ - ১৯৫৬)</h2>
+        <div class="image-box">
+            <img src="pic_gene_1.jpg" alt="First Generation Computer (Vacuum Tubes)">
+        </div>
+        <p>এই সময়ে তৈরি কম্পিউটারগুলোতে মূল ইলেকট্রনিক উপাদান হিসেবে **ভ্যাকুয়াম টিউব (Vacuum Tube)** ব্যবহার করা হতো।</p>
+        <ul class="features-list">
+            <li><i class="fas fa-microchip"></i> <strong>প্রযুক্তি:</strong> ভ্যাকুয়াম টিউব।</li>
+            <li><i class="fas fa-building"></i> <strong>আকার:</strong> বিশাল বড় (একটি ঘরের সমান), ৩০ টন ওজন।</li>
+            <li><i class="fas fa-bolt"></i> <strong>বিদ্যুৎ:</strong> প্রচুর বিদ্যুৎ খরচ হতো এবং অনেক তাপ উৎপন্ন করত।</li>
+            <li><i class="fas fa-cogs"></i> <strong>নির্ভরযোগ্যতা:</strong> প্রায়ই ভ্যাকুয়াম টিউব নষ্ট হয়ে যেত, ফলে মেরামত করা কঠিন ছিল।</li>
+            <li><i class="fas fa-language"></i> <strong>প্রোগ্রামিং:</strong> মেশিন ল্যাঙ্গুয়েজ ব্যবহার করা হতো।</li>
+            <li><i class="fas fa-terminal"></i> <strong>উদাহরণ:</strong> ENIAC, EDVAC, UNIVAC.</li>
+        </ul>
+    </div>
+
+    <div class="generation-card">
+        <h2><span class="badge">২য় প্রজন্ম</span> ট্রানজিস্টর যুগ (১৯৫৬ - ১৯৬৩)</h2>
+        <div class="image-box">
+            <img src="pic_gene_2.jpg" alt="Second Generation Computer (Transistors)">
+        </div>
+        <p>এই প্রজন্মের কম্পিউটারগুলোতে **ট্রানজিস্টর (Transistor)** ব্যবহার শুরু হয়, যা ভ্যাকুয়াম টিউবের চেয়ে অনেক ছোট, দ্রুত এবং কম বিদ্যুৎ ব্যবহার করত।</p>
+        <ul class="features-list">
+            <li><i class="fas fa-microchip"></i> <strong>প্রযুক্তি:</strong> ট্রানজিস্টর।</li>
+            <li><i class="fas fa-desktop"></i> <strong>আকার:</strong> ১ম প্রজন্মের চেয়ে ছোট এবং তুলনামূলকভাবে হালকা।</li>
+            <li><i class="fas fa-bolt"></i> <strong>বিদ্যুৎ:</strong> কম বিদ্যুৎ খরচ, কম তাপ উৎপন্ন হতো।</li>
+            <li><i class="fas fa-cogs"></i> <strong>নির্ভরযোগ্যতা:</strong> অপেক্ষাকৃত বেশি নির্ভরযোগ্য।</li>
+            <li><i class="fas fa-language"></i> <strong>প্রোগ্রামিং:</strong> অ্যাসেম্বলি ল্যাঙ্গুয়েজ ও হাই-লেভেল ল্যাঙ্গুয়েজ (FORTRAN, COBOL) ব্যবহৃত হতো।</li>
+            <li><i class="fas fa-terminal"></i> <strong>উদাহরণ:</strong> IBM 7000 Series.</li>
+        </ul>
+    </div>
+
+    <div class="generation-card">
+        <h2><span class="badge">৩য় প্রজন্ম</span> ইন্টিগ্রেটেড সার্কিট (IC) যুগ (১৯৬৪ - ১৯৭১)</h2>
+        <div class="image-box">
+            <img src="pic_gene_3.jpg" alt="Third Generation Computer (Integrated Circuits)">
+        </div>
+        <p>এই প্রজন্মে **ইন্টিগ্রেটেড সার্কিট (IC)** বা চিপের ব্যবহার শুরু হয়, যেখানে শত শত ট্রানজিস্টর একটি ছোট সিলিকন চিপে স্থাপন করা হতো।</p>
+        <ul class="features-list">
+            <li><i class="fas fa-microchip"></i> <strong>প্রযুক্তি:</strong> ইন্টিগ্রেটেড সার্কিট (IC)।</li>
+            <li><i class="fas fa-laptop-code"></i> <strong>আকার:</strong> আরও ছোট, পোর্টেবল এবং তুলনামূলকভাবে কম দামি।</li>
+            <li><i class="fas fa-bolt"></i> <strong>বিদ্যুৎ:</strong> আরও কম বিদ্যুৎ খরচ এবং কম তাপ।</li>
+            <li><i class="fas fa-cogs"></i> <strong>নির্ভরযোগ্যতা:</strong> অনেক বেশি নির্ভরযোগ্য এবং দ্রুত কাজ করতে পারত।</li>
+            <li><i class="fas fa-keyboard"></i> <strong>ইউজার ইন্টারফেস:</strong> কীবোর্ড ও মনিটরের মাধ্যমে সরাসরি যোগাযোগ (Interactive Interface)।</li>
+            <li><i class="fas fa-terminal"></i> <strong>উদাহরণ:</strong> IBM System/360.</li>
+        </ul>
+    </div>
+
+    <div class="generation-card">
+        <h2><span class="badge">৪র্থ প্রজন্ম</span> মাইক্রোপ্রসেসর যুগ (১৯৭১ - বর্তমান)</h2>
+        <div class="image-box">
+            <img src="pic_gene_4.jpg" alt="Fourth Generation Computer (Microprocessors)">
+        </div>
+        <p>এই প্রজন্মে **মাইক্রোপ্রসেসর (Microprocessor)**-এর আবিষ্কার এক নতুন দিগন্ত উন্মোচন করে। একটি ছোট চিপে পুরো সেন্ট্রাল প্রসেসিং ইউনিট (CPU) স্থাপন করা সম্ভব হয়।</p>
+        <ul class="features-list">
+            <li><i class="fas fa-microchip"></i> <strong>প্রযুক্তি:</strong> মাইক্রোপ্রসেসর (VLSI - Very Large Scale Integration)।</li>
+            <li><i class="fas fa-mobile-alt"></i> <strong>আকার:</strong> অত্যন্ত ছোট, ফলে পার্সোনাল কম্পিউটার (PC), ল্যাপটপ এবং পরবর্তীতে স্মার্টফোনের জন্ম হয়।</li>
+            <li><i class="fas fa-bolt"></i> <strong>গতি ও শক্তি:</strong> অত্যন্ত দ্রুতগতি সম্পন্ন এবং শক্তিশালী।</li>
+            <li><i class="fas fa-network-wired"></i> <strong>নেটওয়ার্কিং:</strong> ইন্টারনেট এবং লোকাল এরিয়া নেটওয়ার্ক (LAN) এর বিকাশ।</li>
+            <li><i class="fas fa-mouse-pointer"></i> <strong>ইউজার ইন্টারফেস:</strong> গ্রাফিক্যাল ইউজার ইন্টারফেস (GUI) এবং মাউসের ব্যবহার শুরু হয়।</li>
+            <li><i class="fas fa-terminal"></i> <strong>উদাহরণ:</strong> Apple Macintosh, IBM PC.</li>
+        </ul>
+    </div>
+
+    <div class="generation-card">
+        <h2><span class="badge">৫ম প্রজন্ম</span> কৃত্রিম বুদ্ধিমত্তা (AI) যুগ (বর্তমান - ভবিষ্যৎ)</h2>
+        <div class="image-box">
+            <img src="pic_gene_5.jpg" alt="Fifth Generation Computer (Artificial Intelligence)">
+        </div>
+        <p>এই প্রজন্মটি **কৃত্রিম বুদ্ধিমত্তা (Artificial Intelligence - AI)** এবং সমান্তরাল প্রসেসিংয়ের (Parallel Processing) উপর ভিত্তি করে গড়ে উঠেছে। কম্পিউটার এখন শুধু নির্দেশ মানে না, বরং শিখতে, বুঝতে এবং মানুষের মতো সিদ্ধান্ত নিতে পারে।</p>
+        <ul class="features-list">
+            <li><i class="fas fa-microchip"></i> <strong>প্রযুক্তি:</strong> কৃত্রিম বুদ্ধিমত্তা (AI), আল্ট্রা লার্জ স্কেল ইন্টিগ্রেশন (ULSI), সমান্তরাল প্রসেসিং।</li>
+            <li><i class="fas fa-robot"></i> <strong>বৈশিষ্ট্য:</strong> ভয়েস রিকগনিশন, ন্যাচারাল ল্যাঙ্গুয়েজ প্রসেসিং, রোবোটিক্স, মেশিন লার্নিং।</li>
+            <li><i class="fas fa-brain"></i> <strong>লক্ষ্য:</strong> এমন কম্পিউটার তৈরি করা যা মানুষের মতো চিন্তা করতে পারে।</li>
+            <li><i class="fas fa-cloud"></i> <strong>অ্যাপ্লিকেশন:</strong> স্মার্ট অ্যাসিস্ট্যান্ট (যেমন Siri, Google Assistant), স্বয়ংক্রিয় গাড়ি, রোগ নির্ণয়।</li>
+            <li><i class="fas fa-terminal"></i> <strong>উদাহরণ:</strong> কোয়ান্টাম কম্পিউটার, বায়ো-কম্পিউটার (গবেষণাধীন)।</li>
+        </ul>
+    </div>
+
+    <div style="text-align: center;">
+        <a href="index.html" class="back-btn"><i class="fas fa-home"></i> ড্যাশবোর্ডে ফিরে যাও</a>
+    </div>
+</div>
+
+<footer>
+    <p>Super Success Computer Education Center | বিপুল সরকার | ফোন: 8017247298</p>
+</footer>
+
+</body>
+</html>
