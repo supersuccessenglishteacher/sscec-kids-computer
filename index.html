@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSCEC Kids Learning Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #6f86d6;
+            --secondary: #48c6ef;
+            --accent: #ff6b6b;
+            --bg: #f8faff;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .header h1 { margin: 0; font-size: 2.2rem; }
+        .header p { opacity: 0.9; margin-top: 10px; font-size: 1.1rem; }
+
+        .container {
+            max-width: 1000px;
+            margin: -40px auto 40px;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .dash-card {
+            background: white;
+            border-radius: 25px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            transition: 0.4s;
+            text-decoration: none;
+            color: #333;
+            border: 2px solid transparent;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .dash-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px rgba(111, 134, 214, 0.2);
+        }
+
+        .icon-box {
+            width: 80px;
+            height: 80px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .c1 { background: #ff9f43; }
+        .c2 { background: #54a0ff; }
+        .c3 { background: #ee5253; }
+
+        .dash-card h3 { margin: 10px 0; font-size: 1.5rem; }
+        .dash-card p { color: #777; font-size: 0.95rem; line-height: 1.4; }
+
+        .btn {
+            margin-top: 20px;
+            padding: 10px 25px;
+            border-radius: 50px;
+            background: var(--primary);
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .dash-card:hover .btn {
+            background: var(--accent);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #777;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            .header { padding: 40px 15px; }
+            .header h1 { font-size: 1.7rem; }
+            .container { margin-top: -20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>🚀 SSCEC Learning Portal</h1>
+    <p>বিপুল স্যার - বাচ্চাদের মজার কম্পিউটার ক্লাস</p>
+</div>
+
+<div class="container">
+    <a href="comp_hist_1.html" class="dash-card">
+        <div class="icon-box c1">
+            <i class="fas fa-book-open"></i>
+        </div>
+        <h3>পার্ট ১: ইতিহাস</h3>
+        <p>কম্পিউটার কীভাবে এলো? অ্যাবাকাস থেকে আধুনিক যুগ পর্যন্ত মজার গল্প।</p>
+        <div class="btn">পড়তে ক্লিক করো</div>
+    </a>
+
+    <a href="comp_hist_2.html" class="dash-card">
+        <div class="icon-box c2">
+            <i class="fas fa-microchip"></i>
+        </div>
+        <h3>পার্ট ২: বেসিকস</h3>
+        <p>ডাটা, ইনফরমেশন এবং বিভিন্ন ধরনের ইলেকট্রনিক যন্ত্রপাতির পরিচয়।</p>
+        <div class="btn">পড়তে ক্লিক করো</div>
+    </a>
+
+    <a href="mock_test.html" class="dash-card">
+        <div class="icon-box c3">
+            <i class="fas fa-user-graduate"></i>
+        </div>
+        <h3>মক টেস্ট</h3>
+        <p>তুমি কতটুকু শিখলে? ১০টি মজার প্রশ্নের মাধ্যমে নিজেকে যাচাই করো।</p>
+        <div class="btn">টেস্ট শুরু করো</div>
+    </a>
+</div>
+
+<div class="footer">
+    <p><strong>Super Success Computer Education Center</strong></p>
+    <p>বিপুল সরকার | ফোন: 8017247298</p>
+</div>
+
+</body>
+</html>
