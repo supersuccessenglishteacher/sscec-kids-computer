@@ -31,11 +31,11 @@
         .header p { opacity: 0.9; margin-top: 10px; font-size: 1.1rem; }
 
         .container {
-            max-width: 1000px;
+            max-width: 1200px; /* কার্ড বাড়ায় কন্টেইনার একটু চওড়া করা হয়েছে */
             margin: -40px auto 40px;
             padding: 20px;
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 25px;
         }
 
@@ -52,6 +52,7 @@
             display: flex;
             flex-direction: column;
             align-items: center;
+            justify-content: space-between; /* কন্টেন্টগুলো সুন্দরভাবে সাজানো থাকবে */
         }
 
         .dash-card:hover {
@@ -61,31 +62,33 @@
         }
 
         .icon-box {
-            width: 80px;
-            height: 80px;
+            width: 70px;
+            height: 70px;
             border-radius: 20px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 2.5rem;
-            margin-bottom: 20px;
+            font-size: 2.2rem;
+            margin-bottom: 15px;
             color: white;
         }
 
-        .c1 { background: #ff9f43; }
-        .c2 { background: #54a0ff; }
-        .c3 { background: #ee5253; }
+        /* কার্ডের আলাদা আলাদা রঙ */
+        .c1 { background: #ff9f43; } /* ইতিহাস */
+        .c2 { background: #54a0ff; } /* বেসিকস */
+        .c4 { background: #1dd1a1; } /* প্রজন্ম - নতুন */
+        .c3 { background: #ee5253; } /* মক টেস্ট */
 
-        .dash-card h3 { margin: 10px 0; font-size: 1.5rem; }
-        .dash-card p { color: #777; font-size: 0.95rem; line-height: 1.4; }
+        .dash-card h3 { margin: 10px 0; font-size: 1.3rem; color: #2c3e50; }
+        .dash-card p { color: #777; font-size: 0.9rem; line-height: 1.4; margin-bottom: 15px; }
 
         .btn {
-            margin-top: 20px;
-            padding: 10px 25px;
+            padding: 8px 20px;
             border-radius: 50px;
             background: var(--primary);
             color: white;
             font-weight: bold;
+            font-size: 0.9rem;
             transition: 0.3s;
         }
 
@@ -99,7 +102,6 @@
             color: #777;
         }
 
-        /* Mobile Responsive */
         @media (max-width: 600px) {
             .header { padding: 40px 15px; }
             .header h1 { font-size: 1.7rem; }
@@ -121,7 +123,7 @@
         </div>
         <h3>পার্ট ১: ইতিহাস</h3>
         <p>কম্পিউটার কীভাবে এলো? অ্যাবাকাস থেকে আধুনিক যুগ পর্যন্ত মজার গল্প।</p>
-        <div class="btn">পড়তে ক্লিক করো</div>
+        <div class="btn">পড়তে ক্লিক করো</div>
     </a>
 
     <a href="comp_hist_2.html" class="dash-card">
@@ -129,8 +131,17 @@
             <i class="fas fa-microchip"></i>
         </div>
         <h3>পার্ট ২: বেসিকস</h3>
-        <p>ডাটা, ইনফরমেশন এবং বিভিন্ন ধরনের ইলেকট্রনিক যন্ত্রপাতির পরিচয়।</p>
-        <div class="btn">পড়তে ক্লিক করো</div>
+        <p>ডাটা, ইনফরমেশন এবং বিভিন্ন ধরনের ইলেকট্রনিক যন্ত্রপাতির পরিচয়।</p>
+        <div class="btn">পড়তে ক্লিক করো</div>
+    </a>
+
+    <a href="comp_gene.html" class="dash-card">
+        <div class="icon-box c4">
+            <i class="fas fa-layer-group"></i>
+        </div>
+        <h3>পার্ট ৩: প্রজন্ম</h3>
+        <p>ভ্যাকুয়াম টিউব থেকে এআই—কম্পিউটারের ৫টি প্রজন্মের বিবর্তন জানো।</p>
+        <div class="btn">শিখতে ক্লিক করো</div>
     </a>
 
     <a href="mock_test.html" class="dash-card">
